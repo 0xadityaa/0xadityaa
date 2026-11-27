@@ -9,11 +9,11 @@ Software engineer in Toronto, mostly backend. I like event-driven systems and fi
 ### Writing
 
 <!-- posts:start -->
-- [Your 100-Example Eval Is Lying About That 3-Point Win](https://www.0xadityaa.dev/blog/your-eval-set-is-too-small-to-tell)
-- [One Long Prompt Can Eat More GPU Than the Whole Model](https://www.0xadityaa.dev/blog/your-context-window-is-a-memory-bill)
-- [Your 95% Reliable Agent Fails Half Its 14-Step Tasks](https://www.0xadityaa.dev/blog/95-percent-per-step-is-a-coin-flip-by-step-14)
-- [Building in Silence Is Not Failure](https://www.0xadityaa.dev/blog/building-in-silence-is-not-failure)
-- [Your MCP Servers Eat 24,000 Tokens Before You Type](https://www.0xadityaa.dev/blog/every-mcp-server-taxes-every-prompt)
+- [Is Your Eval Too Small?](https://www.0xadityaa.dev/blog/your-eval-set-is-too-small-to-tell)
+- [What Does Context Really Cost?](https://www.0xadityaa.dev/blog/your-context-window-is-a-memory-bill)
+- [Why Long Agent Loops Fail](https://www.0xadityaa.dev/blog/95-percent-per-step-is-a-coin-flip-by-step-14)
+- [Building in Silence](https://www.0xadityaa.dev/blog/building-in-silence-is-not-failure)
+- [What Do MCP Servers Cost?](https://www.0xadityaa.dev/blog/every-mcp-server-taxes-every-prompt)
 <!-- posts:end -->
 
 [All posts](https://www.0xadityaa.dev/blog) · [RSS](https://www.0xadityaa.dev/rss.xml)
