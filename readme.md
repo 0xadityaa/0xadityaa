@@ -9,11 +9,11 @@ Software engineer in Toronto, mostly backend. I like event-driven systems and fi
 ### Writing
 
 <!-- posts:start -->
+- [Your 100-Example Eval Is Lying About That 3-Point Win](https://www.0xadityaa.dev/blog/your-eval-set-is-too-small-to-tell)
+- [One Long Prompt Can Eat More GPU Than the Whole Model](https://www.0xadityaa.dev/blog/your-context-window-is-a-memory-bill)
+- [Your 95% Reliable Agent Fails Half Its 14-Step Tasks](https://www.0xadityaa.dev/blog/95-percent-per-step-is-a-coin-flip-by-step-14)
 - [Building in Silence Is Not Failure](https://www.0xadityaa.dev/blog/building-in-silence-is-not-failure)
 - [Your MCP Servers Eat 24,000 Tokens Before You Type](https://www.0xadityaa.dev/blog/every-mcp-server-taxes-every-prompt)
-- [A Folder That Contains Nothing Is a Lie](https://www.0xadityaa.dev/blog/a-folder-that-contains-nothing-is-a-lie)
-- [5% a Day Sounds Gentle. It Isn't.](https://www.0xadityaa.dev/blog/five-percent-a-day-sounds-gentle)
-- [Why Does Every AI Tool Forget You?](https://www.0xadityaa.dev/blog/why-ai-tools-forget-you)
 <!-- posts:end -->
 
 [All posts](https://www.0xadityaa.dev/blog) · [RSS](https://www.0xadityaa.dev/rss.xml)
