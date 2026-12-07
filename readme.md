@@ -9,11 +9,11 @@ Software engineer in Toronto, mostly backend. I like event-driven systems and fi
 ### Writing
 
 <!-- posts:start -->
+- [Why Good Retrieval Still Fails](https://www.0xadityaa.dev/blog/why-agent-memory-fails-after-retrieval)
 - [What Does 4-Bit Really Cost?](https://www.0xadityaa.dev/blog/what-4-bit-quantization-actually-costs)
 - [Is Cheap Code Actually Cheap?](https://www.0xadityaa.dev/blog/is-cheap-code-actually-cheap)
 - [Does Prompt Caching Always Save?](https://www.0xadityaa.dev/blog/prompt-caching-rewards-boring-prompts)
 - [Is Your Eval Too Small?](https://www.0xadityaa.dev/blog/your-eval-set-is-too-small-to-tell)
-- [What Does Context Really Cost?](https://www.0xadityaa.dev/blog/your-context-window-is-a-memory-bill)
 <!-- posts:end -->
 
 [All posts](https://www.0xadityaa.dev/blog) · [RSS](https://www.0xadityaa.dev/rss.xml)
