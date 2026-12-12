@@ -9,11 +9,11 @@ Software engineer in Toronto, mostly backend. I like event-driven systems and fi
 ### Writing
 
 <!-- posts:start -->
+- [Is Exact Match Lying?](https://www.0xadityaa.dev/blog/exact-match-would-fail-the-humans-too)
 - [Is Temperature Zero Deterministic?](https://www.0xadityaa.dev/blog/is-temperature-zero-deterministic)
 - [Why Good Retrieval Still Fails](https://www.0xadityaa.dev/blog/why-agent-memory-fails-after-retrieval)
 - [What Does 4-Bit Really Cost?](https://www.0xadityaa.dev/blog/what-4-bit-quantization-actually-costs)
 - [Is Cheap Code Actually Cheap?](https://www.0xadityaa.dev/blog/is-cheap-code-actually-cheap)
-- [Does Prompt Caching Always Save?](https://www.0xadityaa.dev/blog/prompt-caching-rewards-boring-prompts)
 <!-- posts:end -->
 
 [All posts](https://www.0xadityaa.dev/blog) · [RSS](https://www.0xadityaa.dev/rss.xml)
