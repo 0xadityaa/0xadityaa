@@ -9,11 +9,11 @@ Software engineer in Toronto, mostly backend. I like event-driven systems and fi
 ### Writing
 
 <!-- posts:start -->
+- [Do You Need a Reranker?](https://www.0xadityaa.dev/blog/a-reranker-ties-fusion-at-15-times-the-latency)
 - [Did You Tune Chunk Size?](https://www.0xadityaa.dev/blog/chunk-size-is-a-hyperparameter-you-never-tuned)
 - [Why Do Agent Costs Explode?](https://www.0xadityaa.dev/blog/double-an-agents-steps-and-its-input-nearly-quadruples)
 - [Is Your LLM Judge Guessing?](https://www.0xadityaa.dev/blog/is-your-llm-judge-guessing)
 - [Is Exact Match Lying?](https://www.0xadityaa.dev/blog/exact-match-would-fail-the-humans-too)
-- [Is Temperature Zero Deterministic?](https://www.0xadityaa.dev/blog/is-temperature-zero-deterministic)
 <!-- posts:end -->
 
 [All posts](https://www.0xadityaa.dev/blog) · [RSS](https://www.0xadityaa.dev/rss.xml)
